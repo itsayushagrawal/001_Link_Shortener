@@ -4,7 +4,7 @@ A lightweight URL shortener built using **Python, FastAPI and PostgreSQL**, feat
 
 The application converts long URLs into compact, shareable links and redirects users to their original destinations.
 
-**Live Demo:** [Your Vercel Domain](https://ayushlnk.vercel.app/)
+**Live Demo:** [https://ayushlnk.vercel.app/](https://ayushlnk.vercel.app/)
 
 ## Features
 
